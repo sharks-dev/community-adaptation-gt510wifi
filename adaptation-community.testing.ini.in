@@ -4,4 +4,4 @@ pattern = Feature community adaptation
 description = Enable ssu for community ports
 
 [repositories]
-adaptation-community = https://repo.sailfishos.org/obs/nemo:/testing:/hw:/duoqin:/f21pro:/%(releaseMajorMinor)/sailfishos_%(releaseMajorMinor)_%(arch)/
+adaptation-community = https://repo.sailfishos.org/obs/nemo:/testing:/hw:/samsung:/gt510wifi:/%(releaseMajorMinor)/sailfishos_%(releaseMajorMinor)_%(arch)/
